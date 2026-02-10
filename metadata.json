@@ -1,0 +1,5 @@
+{
+  "name": "Copy of ReliableForm",
+  "description": "A production-quality React app demonstrating eventually consistent form submission with idempotency, automatic retries, and race-condition handling.",
+  "requestFramePermissions": []
+}
